@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+    background: #1e3a8a;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO (VERY SMALL BLUE GAP FIX) */
+.hero {
+    height: 45vh;   /* reduced more */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #3b82f6, #1d4ed8);
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin: 4px 0;
+}
+
+.hero button {
+    margin-top: 10px;
+    padding: 16px 34px;     /* increased size */
+    font-size: 18px;        /* bigger text */
+    font-weight: bold;
+    border: none;
+    background: #facc15;
+    color: black;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.hero button:hover {
+    transform: scale(1.08);
+    background: #eab308;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+/* ABOUT */
+.about-section {
+    text-align: center;
+    padding: 15px 10px;   /* reduced gap */
+}
+
+.about-box {
+    width: 55%;
+    margin: 10px auto;
+    padding: 12px;
+    background: #f3f4f6;
+    border-radius: 10px;
+}
+
+.about p {
+    text-align: center;
+    font-size: 17px;
+    margin: 10px 0;
+    line-height: 2;   /* increased spacing between lines */
+}
+
+/* SKILLS */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-card {
+    background: #e0e7ff;
+    padding: 16px 26px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+/* GOALS */
+.goals-list {
+    list-style: none;
+    text-align: center;
+}
+
+.goals-list li {
+    width: 55%;
+    margin: 6px auto;
+    padding: 10px;
+    background: #fef3c7;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    padding: 20px;
+}
+
+.contact-box {
+    display: inline-block;
+    padding: 12px;
+    background: #f3f4f6;
+    border-radius: 8px;
+    width: 50%;
+}
+
+/* FOOTER */
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
